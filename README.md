@@ -13,3 +13,5 @@ As a log manager and race/tt effort analysis - what will work at which condition
 - 📈 Calculate relative effort metrics.
 - 🏃 View workout splits without opening each activity.
 - 🔍 Quickly review activities from a single dashboard and foucs on goal and today's work
+Need to do restructuring and working on thinking about it how to integrate idea
+and prototype and real quick implementation... Tomorrow will be day with positive push.
