@@ -91,7 +91,7 @@ def plot(df, weekly, out_file):
 
 
 def main():
-    folder = sys.argv[1] if len(sys.argv) > 1 else "."
+    folder = sys.argv[1] if len(sys.argv) > 1 else Path.cwd()
     df = load_folder(folder)
     weekly = weekly_summary(df)
 
